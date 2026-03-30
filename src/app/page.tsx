@@ -56,7 +56,7 @@ export default function LandingPage() {
           handle: "@elena_v",
           testimonial: "Exquisite quality and timeless beauty. Spark Bar has become my favorite destination.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/high-fashion-look-glamor-closeup-portrait-beautiful-sexy-stylish-brunette-caucasian-young-woman-model-with-bright-makeup_158538-2790.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/high-fashion-look-glamor-closeup-portrait-beautiful-sexy-stylish-brunette-caucasian-young-woman-model-with-bright-makeup_158538-2790.jpg?_wi=1",
           imageAlt: "elegant jewelry boutique lifestyle photography",
         },
         {
@@ -64,7 +64,7 @@ export default function LandingPage() {
           handle: "@mluxury",
           testimonial: "Truly premium jewelry that stands out. The craftsmanship is simply unparalleled.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/hands-craftswoman-using-pliers_107420-65193.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/hands-craftswoman-using-pliers_107420-65193.jpg?_wi=1",
           imageAlt: "artisan hands crafting delicate jewelry",
         },
         {
@@ -72,7 +72,7 @@ export default function LandingPage() {
           handle: "@sarah_style",
           testimonial: "I get compliments every time I wear my Spark Bar set. Pure elegance.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/closeup-shot-female-wearing-beautiful-silver-necklace-with-pendant_181624-15490.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/closeup-shot-female-wearing-beautiful-silver-necklace-with-pendant_181624-15490.jpg?_wi=1",
           imageAlt: "gold ring diamond luxury isolated",
         },
         {
@@ -80,7 +80,7 @@ export default function LandingPage() {
           handle: "@dave_w",
           testimonial: "Perfect gift for my anniversary. The attention to detail is remarkable.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-man-kissing-her-girlfriend-s-hand_23-2147891263.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-man-kissing-her-girlfriend-s-hand_23-2147891263.jpg?_wi=1",
           imageAlt: "minimalist gold bracelet jewelry shop",
         },
         {
@@ -88,7 +88,7 @@ export default function LandingPage() {
           handle: "@linda_m",
           testimonial: "Ethical and gorgeous. I love the story behind every piece I own.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-woman-enjoying-tropical-mojito-cocktail-decorated-with-fresh-fruit-her-summer-vacation_158538-8086.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-woman-enjoying-tropical-mojito-cocktail-decorated-with-fresh-fruit-her-summer-vacation_158538-8086.jpg?_wi=1",
           imageAlt: "exquisite pair of diamond earrings",
         },
       ]}
@@ -102,7 +102,7 @@ export default function LandingPage() {
           href: "#about",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/high-fashion-look-glamor-closeup-portrait-beautiful-sexy-stylish-brunette-caucasian-young-woman-model-with-bright-makeup_158538-2790.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/high-fashion-look-glamor-closeup-portrait-beautiful-sexy-stylish-brunette-caucasian-young-woman-model-with-bright-makeup_158538-2790.jpg?_wi=2"
       mediaAnimation="blur-reveal"
       avatars={[
         {
@@ -159,7 +159,7 @@ export default function LandingPage() {
       description="At Spark Bar Jewelry, we believe that jewelry is more than an accessory—it's an extension of your legacy. Our pieces are handcrafted by master artisans using ethically sourced materials."
       subdescription="Every sparkle tells a story of commitment, precision, and love."
       icon={Sparkles}
-      imageSrc="http://img.b2bpic.net/free-photo/hands-craftswoman-using-pliers_107420-65193.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/hands-craftswoman-using-pliers_107420-65193.jpg?_wi=2"
       mediaAnimation="slide-up"
     />
   </div>
@@ -175,7 +175,7 @@ export default function LandingPage() {
           title: "Ethically Sourced",
           subtitle: "Conscious Luxury",
           description: "We ensure every gemstone and gold ounce is responsibly mined and ethically sourced.",
-          imageSrc: "http://img.b2bpic.net/free-photo/closeup-shot-female-wearing-beautiful-silver-necklace-with-pendant_181624-15490.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/closeup-shot-female-wearing-beautiful-silver-necklace-with-pendant_181624-15490.jpg?_wi=2",
         },
         {
           id: 2,
@@ -183,7 +183,7 @@ export default function LandingPage() {
           title: "Master Craftsmanship",
           subtitle: "Artisan Made",
           description: "Hand-finished pieces that adhere to the highest standards of luxury jewelry making.",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-man-kissing-her-girlfriend-s-hand_23-2147891263.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-man-kissing-her-girlfriend-s-hand_23-2147891263.jpg?_wi=2",
         },
         {
           id: 3,
@@ -191,7 +191,7 @@ export default function LandingPage() {
           title: "Timeless Style",
           subtitle: "Everlasting Design",
           description: "Minimalist aesthetics that never go out of style, perfect for everyday luxury.",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-woman-enjoying-tropical-mojito-cocktail-decorated-with-fresh-fruit-her-summer-vacation_158538-8086.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-woman-enjoying-tropical-mojito-cocktail-decorated-with-fresh-fruit-her-summer-vacation_158538-8086.jpg?_wi=2",
         },
       ]}
       title="The Spark Bar Promise"
@@ -210,19 +210,19 @@ export default function LandingPage() {
           id: "p1",
           name: "Radiant Solitaire Ring",
           price: "$1,250",
-          imageSrc: "http://img.b2bpic.net/free-photo/closeup-shot-female-wearing-beautiful-silver-necklace-with-pendant_181624-15490.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/closeup-shot-female-wearing-beautiful-silver-necklace-with-pendant_181624-15490.jpg?_wi=3",
         },
         {
           id: "p2",
           name: "Celestial Gold Bracelet",
           price: "$890",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-man-kissing-her-girlfriend-s-hand_23-2147891263.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-man-kissing-her-girlfriend-s-hand_23-2147891263.jpg?_wi=3",
         },
         {
           id: "p3",
           name: "Minimalist Drop Earrings",
           price: "$650",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-woman-enjoying-tropical-mojito-cocktail-decorated-with-fresh-fruit-her-summer-vacation_158538-8086.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-woman-enjoying-tropical-mojito-cocktail-decorated-with-fresh-fruit-her-summer-vacation_158538-8086.jpg?_wi=3",
         },
       ]}
       title="Curated Collections"
@@ -243,7 +243,7 @@ export default function LandingPage() {
           role: "Collector",
           company: "Fine Arts",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/elegant-beautiful-blonde-woman-white-stylish-blouse-pearl-jewelry-smiles-widely-looks-away-sits-by-little-table-street-cafe_197531-23208.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/elegant-beautiful-blonde-woman-white-stylish-blouse-pearl-jewelry-smiles-widely-looks-away-sits-by-little-table-street-cafe_197531-23208.jpg?_wi=1",
         },
         {
           id: "2",
@@ -275,7 +275,7 @@ export default function LandingPage() {
           role: "Editor",
           company: "Design Daily",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/elegant-beautiful-blonde-woman-white-stylish-blouse-pearl-jewelry-smiles-widely-looks-away-sits-by-little-table-street-cafe_197531-23208.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/elegant-beautiful-blonde-woman-white-stylish-blouse-pearl-jewelry-smiles-widely-looks-away-sits-by-little-table-street-cafe_197531-23208.jpg?_wi=2",
         },
       ]}
       title="Loved by Our Community"
