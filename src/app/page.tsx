@@ -42,7 +42,7 @@ export default function LandingPage() {
         <div id="hero" data-section="hero">
           <HeroSplitTestimonial
             background={{ variant: "sparkles-gradient" }}
-            title="Timeles Elegance, Crafted for You."
+            title="Timeless Elegance, Crafted for You."
             description="Spark Bar Jewelry brings refined artistry to every piece, celebrating your most precious moments with sophisticated designs that glow from within."
             testimonials={[
               { name: "Elena V.", handle: "@elena_v", testimonial: "Exquisite quality and timeless beauty. Spark Bar has become my favorite destination.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/high-fashion-look-glamor-closeup-portrait-beautiful-sexy-stylish-brunette-caucasian-young-woman-model-with-bright-makeup_158538-2790.jpg?_wi=1", imageAlt: "elegant jewelry boutique lifestyle photography" },
